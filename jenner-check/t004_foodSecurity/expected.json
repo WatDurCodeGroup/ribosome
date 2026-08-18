@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T19:58:00Z",
+  "_captured_run_id": "r_d27c136fa2d84ef4af2b5b434a839895",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.mock_cchs (3 rows, 24 columns).",
+    "No invalid parameters were detected.",
+    "NOTE: Wrote work.fs_out (3 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

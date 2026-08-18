@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_aboriginalIdentity",
+  "source_file": "src/aboriginalIdentity.sas",
+  "source_blob_sha": "fed0e4340e8cf64c1e86b78b74cc8d293750fe18",
+  "source_commit": "43d05457372eb522ed26740f663b78f8bd27f47e",
+  "notes": "aboriginalIdentity dummy-codes sdcdvabt into a 0/1 flag; validate.sas is the shared parameter-check macro every ribosome macro calls. Both macro bodies copied verbatim. Added a 10-row synthetic mock_cchs table (ont_id, sdcdvabt) matching the codebook the macro's header comment documents, since the repo ships no sample CCHS data, plus a small caller + PROC PRINT/FREQ to exercise the macro standalone."
+}

@@ -1,0 +1,17 @@
+                                         foodSecurity output (mock CCHS sample)
+
+ont_id  dhh_age  foodInsecureAdult  foodInsecureChild  foodInsecureHome  foodInsecureHome2
+  4001       41                  0                  .                 0                  0
+  4002       35                  1                  1                 1                  1
+  4003       29                  .                  .                 .                  .
+
+                                               foodInsecureHome frequency
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+foodInsecureHome    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+.                           1     33.33            1        33.33
+0                           1     33.33            2        66.67
+1                           1     33.33            3       100.00

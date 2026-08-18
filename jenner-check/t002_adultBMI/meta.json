@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adultBMI",
+  "source_file": "src/adultBMI.sas",
+  "source_blob_sha": "7aa779dff41a65e3eb4519453f7e6bbb643bb953",
+  "source_commit": "43d05457372eb522ed26740f663b78f8bd27f47e",
+  "notes": "adultBMI dummy-codes hwtdvisw into a 3-level BMI category, then applies the excBreastfeeding=TRUE population exclusion branch (sets adultBMI=. and exclude=1 for mex_110=1). Macro body copied verbatim, including the %if/%else on %upcase(&excBreastfeeding). Added a 10-row synthetic mock_cchs table (ont_id, hwtdvisw, mex_110) matching the codebook in the macro's header comment, plus a caller invoking excBreastfeeding=TRUE and PROC PRINT/FREQ to show the exclusion firing correctly."
+}

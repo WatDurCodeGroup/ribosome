@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_secondHandSmoke",
+  "source_file": "src/secondHandSmoke.sas",
+  "source_blob_sha": "c238b2a6ad121b7d498282231088704b236c89bf",
+  "source_commit": "43d05457372eb522ed26740f663b78f8bd27f47e",
+  "notes": "secondHandSmoke uses positional variable-range keep= (mac_005--mac_015, ets_030--ets_040) and an inline coding-error repair ahead of its SELECT recodes, then the nonSmokersOnly=TRUE exclusion. Macro body copied verbatim. Added a 4-row synthetic mock_cchs table with mac_005/mac_010/mac_015 and ets_030/ets_035/ets_040 declared adjacently (required by the -- range syntax), covering an exposed non-smoker, an unexposed non-smoker, an excluded smoker, and a fully-NA respondent, plus a caller and PROC PRINT/FREQ."
+}
