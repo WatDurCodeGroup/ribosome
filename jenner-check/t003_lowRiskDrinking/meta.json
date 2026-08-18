@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_lowRiskDrinking",
+  "source_file": "src/lowRiskDrinking.sas",
+  "source_blob_sha": "16c3bb2c88f6c9f7502bc6168656c3fa64eb1659",
+  "source_commit": "43d05457372eb522ed26740f663b78f8bd27f47e",
+  "notes": "lowRiskDrinking is ribosome's most involved macro: it re-derives ALWDVLTR (the macro's own comment cites the 2016 CCHS errata fix) from a range of ALW_010-ALW_040/ALWDVWKY variables with DHH_SEX-specific thresholds, then applies adultsOnly=TRUE. Macro body copied verbatim. Added a 10-row synthetic mock_cchs table (doalw, alc_005/010, alw_005..040, alwdvwky, dhh_age, dhh_sex) covering the DOALW-skip, missing-code (998), low-risk, high-risk, and under-19-exclusion branches, plus a caller and PROC PRINT/FREQ."
+}

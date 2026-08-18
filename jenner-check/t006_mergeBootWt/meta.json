@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_mergeBootWt",
+  "source_file": "src/mergeBootWt.sas",
+  "source_blob_sha": "a2f89f943ed71e4226a5f562043ab685023fc00d",
+  "source_commit": "43d05457372eb522ed26740f663b78f8bd27f47e",
+  "notes": "mergeBootWt is the one ribosome macro that isn't a per-indicator recode: it PROC SORTs both inputs and MERGEs them by ont_id, computing excwgt only when the analysis dataset carries an EXCLUDE flag (detected via %sysfunc(varnum(...))). Macro body copied verbatim. Added a 4-row synthetic mock_analysis (deliberately unsorted, with one excluded respondent) and a 4-row mock_boot bootstrap-weights table, plus a caller and PROC PRINT showing excwgt correctly nulled for the excluded row and carried through for the rest."
+}

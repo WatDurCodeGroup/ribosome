@@ -1,0 +1,38 @@
+                             secondHandSmoke output, nonSmokersOnly=TRUE (mock CCHS sample)
+
+ont_id  smk_005  etsWorkSchool  etsPublic  etsVehicle  etsAny  exclude
+  5001        3              0          0           1       1        .
+  5002        2              0          0           0       0        .
+  5003        1              .          .           .       .        1
+  5004        3              0          0           0       0        .
+
+                                               etsAny x exclude cross-tab
+
+                                                   The FREQ Procedure
+
+Table of etsAny by exclude
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+etsAny |           |         1 |      Total
+-------+-----------+-----------+-----------
+       |         0 |         1 |          1
+       |      0.00 |     25.00 |      25.00
+       |      0.00 |    100.00 |     100.00
+       |      0.00 |    100.00 |      25.00
+-------+-----------+-----------+-----------
+0      |         2 |         0 |          2
+       |     50.00 |      0.00 |      50.00
+       |    100.00 |      0.00 |     100.00
+       |     66.67 |      0.00 |      50.00
+-------+-----------+-----------+-----------
+1      |         1 |         0 |          1
+       |     25.00 |      0.00 |      25.00
+       |    100.00 |      0.00 |     100.00
+       |     33.33 |      0.00 |      25.00
+-------+-----------+-----------+-----------
+Total  |         3 |         1 |          4
+

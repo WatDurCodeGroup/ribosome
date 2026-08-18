@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_foodSecurity",
+  "source_file": "src/foodSecurity.sas",
+  "source_blob_sha": "0b5eabaeb3caa6d38aee316aa290daf57b4d263c",
+  "source_commit": "43d05457372eb522ed26740f663b78f8bd27f47e",
+  "notes": "foodSecurity is ribosome's largest macro: colon-wildcard keep=/drop= on FSC_010-FSC_095, nine-code missing-data repair, and multi-branch FSCDVAFS/FSCDVCFS/FSCDVHFS scoring. Macro body copied verbatim. Added a 3-row synthetic mock_cchs table covering a food-secure adult-only household, a food-insecure household with children, and a DOFSC=2 (module skipped) case, plus a caller and PROC PRINT/FREQ over the four derived flags."
+}
